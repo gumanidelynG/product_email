@@ -1,10 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\CarController;
+use App\Http\Controllers\ProductController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\ProfileController;
-use App\Http\Controllers\CarEmailController;
+use App\Http\Controllers\ProductEmailController;
 use App\Http\Controllers\AnnouncementController;
 
 /*
@@ -20,14 +20,14 @@ Route::get('/', function () {
 
 /*
 |--------------------------------------------------------------------------
-| Cars
+| Products
 |--------------------------------------------------------------------------
 */
-Route::resource('cars', CarController::class);
+Route::resource('products', ProductController::class);
 
-// Send car email
-Route::post('/cars/{car}/email', [CarEmailController::class, 'send'])
-    ->name('cars.email');
+// Send product email
+Route::post('/products/{product}/email', [ProductEmailController::class, 'send'])
+    ->name('products.email');
 
 /*
 |--------------------------------------------------------------------------

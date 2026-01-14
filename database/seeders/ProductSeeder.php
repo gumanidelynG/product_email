@@ -2,17 +2,16 @@
 
 namespace Database\Seeders;
 
-use App\Models\Car;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\Product;
 use Illuminate\Database\Seeder;
 
-class CarSeeder extends Seeder
+class ProductSeeder extends Seeder
 {
     /**
      * Run the database seeds.
      */
     public function run(): void
     {
-        Car::factory()->count(50)->create();
+        Product::factory()->count(50)->create();
     }
 }

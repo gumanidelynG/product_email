@@ -1,22 +1,22 @@
 @extends('layouts.main')
 
-@section('title', 'Welcome to CarShop')
+@section('title', 'Welcome to ProductShop')
 
 @section('content')
     <!-- Hero Section -->
-    <div class="relative bg-gradient-to-r from-blue-600 to-blue-800 dark:from-blue-800 dark:to-blue-950">
+    <div class="relative bg-gradient-to-r from-gray-600 to-blue-800 dark:from-gray-800 dark:to-gray-950">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
             <div class="text-center">
                 <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl">
                     <span class="block">Find Your Perfect</span>
-                    <span class="block text-blue-200">Dream Car Today</span>
+                    <span class="block text-blue-200">Product Today</span>
                 </h1>
                 <p class="mt-6 max-w-2xl mx-auto text-xl text-blue-100">
-                    Browse our extensive collection of quality vehicles. From sedans to SUVs, find the perfect ride that fits your lifestyle and budget.
+                    Browse our curated collection of quality products. Find the right items that fit your needs and budget.
                 </p>
                 <div class="mt-10 flex justify-center gap-4">
-                    <a href="{{ route('cars.index') }}" class="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-blue-50 transition-colors duration-200">
-                        Browse Cars
+                    <a href="{{ route('products.index') }}" class="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-blue-50 transition-colors duration-200">
+                        Browse Products
                         <svg class="ml-2 -mr-1 w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                             <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
                         </svg>
@@ -33,12 +33,7 @@
     <div class="py-16 bg-white dark:bg-gray-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center">
-                <h2 class="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
-                    Why Choose CarShop?
-                </h2>
-                <p class="mt-4 text-lg text-gray-600 dark:text-gray-400">
-                    We make car buying simple, transparent, and enjoyable.
-                </p>
+               
             </div>
 
             <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -126,15 +121,15 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div class="bg-blue-600 dark:bg-blue-700 rounded-2xl shadow-xl overflow-hidden">
                 <div class="px-6 py-12 sm:px-12 sm:py-16 text-center">
-                    <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
-                        Ready to Find Your Next Car?
+                    <!-- <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                        Ready to Find Great Products?
                     </h2>
                     <p class="mt-4 text-lg text-blue-100">
-                        Start browsing our inventory or get in touch with our team today.
-                    </p>
+                        Start browsing our product catalog or get in touch with our team today.
+                    </p> -->
                     <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-                        <a href="{{ route('cars.index') }}" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-blue-50">
-                            View Inventory
+                        <a href="{{ route('products.index') }}" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-blue-50">
+                            View Products
                         </a>
                         <a href="#" class="inline-flex items-center justify-center px-8 py-3 border-2 border-white text-base font-medium rounded-md text-white hover:bg-blue-700">
                             Contact Us
